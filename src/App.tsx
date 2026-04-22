@@ -4,7 +4,7 @@
  */
 
 import { motion } from 'motion/react';
-import { Mail, ArrowRight, Smartphone, Settings } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
 export default function App() {
   return (
@@ -28,11 +28,6 @@ export default function App() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
-            <div className="flex gap-4 mb-8 text-brand-accent">
-              <Smartphone className="w-5 h-5" />
-              <Settings className="w-5 h-5" />
-            </div>
-
             <h1 className="text-5xl md:text-8xl font-display font-bold tracking-tight text-brand-ink leading-[1.05] mb-12">
               JAB Studios LLC <br />
               <span className="text-brand-muted font-light italic">builds mobile applications and software solutions.</span>
@@ -67,4 +62,3 @@ export default function App() {
     </div>
   );
 }
-
